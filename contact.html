@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact POCMA | Point of Care Marketing Association</title>
+<meta name="description" content="Contact the Point of Care Marketing Association. Membership inquiries, event questions, and partnership opportunities.">
+<link rel="canonical" href="https://pocma.vercel.app/contact.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" id="navbar" role="navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">POC<span>MA</span></a>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="leadership.html">Leadership</a>
+      <a href="members.html">Members</a>
+      <a href="resources.html">Resources</a>
+      <a href="events.html">Events</a>
+      <a href="membership.html">Membership</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="membership.html" class="nav-cta">Join POCMA</a>
+    <button class="mobile-toggle" aria-label="Open menu">&#9776;</button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" aria-label="Close menu">&times;</button>
+  <a href="about.html">About</a>
+  <a href="leadership.html">Leadership</a>
+  <a href="members.html">Members</a>
+  <a href="resources.html">Resources</a>
+  <a href="events.html">Events</a>
+  <a href="membership.html">Membership</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<header style="padding-top:140px; padding-bottom:var(--space-xl); background:var(--warm);">
+  <div class="container">
+    <h4 style="margin-bottom:var(--space-sm);">Get in Touch</h4>
+    <h1>Contact Us</h1>
+    <p style="max-width:600px; color:var(--gray); font-size:1.1rem;">Membership inquiries, event questions, partnership opportunities, and media requests.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="form-section">
+      <div class="fade-up">
+        <h3 style="margin-bottom:var(--space-lg); font-family:var(--font-display); font-size:1.6rem;">Contact Information</h3>
+        
+        <div class="contact-info-item">
+          <div class="contact-icon">&#9993;</div>
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:info@pocmarketing.org">info@pocmarketing.org</a></p>
+            <p style="font-size:0.8rem;">General inquiries</p>
+          </div>
+        </div>
+        
+        <div class="contact-info-item">
+          <div class="contact-icon">&#128205;</div>
+          <div>
+            <h4>Location</h4>
+            <p>New York City, NY</p>
+            <p style="font-size:0.8rem;">Headquarters</p>
+          </div>
+        </div>
+        
+        <div class="contact-info-item">
+          <div class="contact-icon">&#128197;</div>
+          <div>
+            <h4>Response Time</h4>
+            <p>Email: Within 48 hours</p>
+            <p style="font-size:0.8rem;">Membership: Within 24 hours</p>
+          </div>
+        </div>
+
+        <div style="margin-top:var(--space-xl); padding:var(--space-lg); background:var(--midnight); border-radius:var(--radius-md); color:var(--white);">
+          <h4 style="color:var(--gold); margin-bottom:var(--space-sm);">Schedule a Meeting</h4>
+          <p style="color:rgba(255,255,255,0.7); font-size:0.9rem; margin-bottom:var(--space-md);">Prefer to speak directly? Schedule a 30-minute call with our membership team.</p>
+          <a href="mailto:info@pocmarketing.org?subject=Schedule%20a%20Meeting" class="btn btn-primary" style="display:inline-block;">Request a Call</a>
+        </div>
+      </div>
+      
+      <div class="fade-up fade-up-delay-1">
+        <div style="background:var(--white); border:1px solid rgba(7,18,33,0.08); border-radius:var(--radius-lg); padding:var(--space-xl); box-shadow:var(--shadow-sm);">
+          <h3 style="margin-bottom:var(--space-lg); font-family:var(--font-display); font-size:1.6rem;">Send a Message</h3>
+          
+          <form id="contactForm">
+            <div id="formSuccess" style="display:none; background:rgba(45,134,89,0.08); border:1px solid var(--success); border-radius:var(--radius-sm); padding:var(--space-md); margin-bottom:var(--space-md); text-align:center;">
+              <p style="margin:0; color:var(--success); font-weight:600;">&#10003; Message sent successfully. We'll reply within 48 hours.</p>
+            </div>
+            <div id="formError" style="display:none; background:rgba(204,0,0,0.06); border:1px solid #cc0000; border-radius:var(--radius-sm); padding:var(--space-md); margin-bottom:var(--space-md); text-align:center;">
+              <p style="margin:0; color:#cc0000; font-weight:500;">Something went wrong. Please try again.</p>
+            </div>
+            
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-md);">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required placeholder="John">
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required placeholder="Smith">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="john.smith@company.com">
+            </div>
+            
+            <div class="form-group">
+              <label for="company">Company / Organization *</label>
+              <input type="text" id="company" name="company" required placeholder="Your organization">
+            </div>
+            
+            <div class="form-group">
+              <label for="inquiry">Inquiry Type *</label>
+              <select id="inquiry" name="inquiry" required>
+                <option value="">Select inquiry type</option>
+                <option value="membership">Membership Application</option>
+                <option value="events">Event Registration</option>
+                <option value="partnership">Partnership Opportunity</option>
+                <option value="media">Media Inquiry</option>
+                <option value="speaking">Speaking Opportunity</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+            </div>
+            
+            <button type="submit" class="form-submit">Send Message</button>
+            
+            <p style="font-size:0.75rem; color:var(--gray); text-align:center; margin-top:var(--space-sm); margin-bottom:0;">By submitting, you agree to our privacy policy. We respect your data.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">POCMA</div><p>Point of Care Marketing Association.</p></div>
+      <div class="footer-col">
+        <h4>Organization</h4>
+        <a href="about.html">About Us</a>
+        <a href="leadership.html">Leadership</a>
+        <a href="members.html">Our Members</a>
+        <a href="membership.html">Membership</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="resources.html">Blogs</a>
+        <a href="resources.html">Case Studies</a>
+        <a href="resources.html">White Papers</a>
+        <a href="resources.html">Reports</a>
+      </div>
+      <div class="footer-col">
+        <h4>Events</h4>
+        <a href="events.html">POC NOW Summit</a>
+        <a href="events.html">Candid Conversations</a>
+        <a href="events.html">Cocktails & Connections</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Point of Care Marketing Association</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+<script src="main.js"></script>
+</body>
+</html>

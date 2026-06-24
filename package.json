@@ -1,0 +1,8 @@
+{
+  "name": "pocma-site",
+  "version": "1.0.0",
+  "description": "GEO-AEO-optimized static site for Point of Care Marketing Association",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'"
+  }
+}

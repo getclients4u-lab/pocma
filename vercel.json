@@ -1,0 +1,13 @@
+{
+  "framework": null,
+  "outputDirectory": ".",
+  "routes": [
+    { "src": "/about", "dest": "/about.html" },
+    { "src": "/leadership", "dest": "/leadership.html" },
+    { "src": "/members", "dest": "/members.html" },
+    { "src": "/resources", "dest": "/resources.html" },
+    { "src": "/events", "dest": "/events.html" },
+    { "src": "/membership", "dest": "/membership.html" },
+    { "src": "/contact", "dest": "/contact.html" }
+  ]
+}
